@@ -4,6 +4,8 @@ A standalone verification learning project demonstrating explicit state transiti
 
 **Educational prototype; synthetic data only. Not clinical validation, regulatory compliance, or medical-device software.**
 
+**[Launch interactive browser demo](https://safwan-medtech-software-verificati-scriptsocean1-8042s-projects.vercel.app)** (JavaScript simulation; native code is built separately.)
+
 ## Run
 On Ubuntu 24.04:
 ```sh

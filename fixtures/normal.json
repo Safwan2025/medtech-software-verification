@@ -1,0 +1,1 @@
+[{"action":"start","state":"Live","frames":0},{"action":"ingest","state":"Live","frames":1},{"action":"freeze","state":"Frozen","frames":1},{"action":"ingest","state":"Frozen","frames":1},{"action":"resume","state":"Live","frames":1},{"action":"fault","state":"Fault","frames":1},{"action":"reset","state":"Idle","frames":0}]

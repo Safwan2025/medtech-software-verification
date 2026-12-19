@@ -1,5 +1,7 @@
 # VerifyLab — MedTech Software Verification
 
+> Part of Safwan Kher Allah's engineering portfolio → **[Portfolio Hub & interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/)**
+
 A standalone verification learning project demonstrating explicit state transitions, requirements traceability, Qt Test, QML Quick Test, Python fault injection and reproducible CI.
 
 **Educational prototype; synthetic data only. Not clinical validation, regulatory compliance, or medical-device software.**
